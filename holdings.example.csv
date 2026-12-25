@@ -1,0 +1,6 @@
+type,symbol,name,quantity,avg_cost,current_price,dividend_per_share,ex_dividend_date,note
+etf,0050,範例台灣50 ETF,2500,160,180,2.4,2026-07-18,範例核心市值型 ETF
+etf,0056,範例高股息 ETF,5000,36,40,1.1,2026-04-20,範例季配息 ETF
+fund,FND-GLOBAL,範例全球股票基金,10000,16,15,0,,範例累積型基金
+cash,CASH-TWD,新台幣活存,200000,1,1,0,,範例緊急預備金
+loan,LOAN-HOME,範例房屋貸款,250000,1,1,0,,"月還款 15,000 元"
